@@ -61,11 +61,60 @@ void DisplayRenderer::drawDiceFrame(){
 	rotateMask(MaskId::RoundedCorner, maskData, Rotation::Deg180);
 	convertMaskToRGB565(maskData, sizeof(maskData), data);
 	DisplayDriver::getInstance().drawWindow(103, 87, 106, 90, data, sizeof(data));
+
+	drawPips(6);
 }
 
+void DisplayRenderer::drawPips(uint8_t faceNumber){
+	if (faceNumber < 1 || faceNumber > 6) return;
+	uint8_t data[sizeof(dicePipMaskData)*2];
+	convertMaskToRGB565(dicePipMaskData, sizeof(dicePipMaskData), data);
+    switch (faceNumber) {
+        case 1:
+        	DisplayDriver::getInstance().drawWindow(75, 59, 84, 68, data, sizeof(data));
+            break;
 
+        case 2:
+        	DisplayDriver::getInstance().drawWindow(63, 47, 72, 56, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(87, 71, 96, 80, data, sizeof(data));
+            break;
 
-void DisplayRenderer::convertMaskToRGB565(uint8_t* mask, uint8_t size, uint8_t* outData)
+        case 3:
+        	DisplayDriver::getInstance().drawWindow(87, 47, 96, 56, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(75, 59, 84, 68, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(63, 71, 72, 80, data, sizeof(data));
+            break;
+
+        case 4:
+        	DisplayDriver::getInstance().drawWindow(63, 47, 72, 56, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(87, 47, 96, 56, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(63, 71, 72, 80, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(87, 71, 96, 80, data, sizeof(data));
+            break;
+
+        case 5:
+        	DisplayDriver::getInstance().drawWindow(63, 47, 72, 56, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(87, 47, 96, 56, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(75, 59, 84, 68, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(63, 71, 72, 80, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(87, 71, 96, 80, data, sizeof(data));
+            break;
+
+        case 6:
+        	DisplayDriver::getInstance().drawWindow(63, 47, 72, 56, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(87, 47, 96, 56, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(63, 59, 72, 68, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(87, 59, 96, 68, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(63, 71, 72, 80, data, sizeof(data));
+        	DisplayDriver::getInstance().drawWindow(87, 71, 96, 80, data, sizeof(data));
+            break;
+
+        default:
+            break;
+    }
+}
+
+void DisplayRenderer::convertMaskToRGB565(const uint8_t* mask, uint8_t size, uint8_t* outData)
 {
     for (size_t i = 0; i < size; i++) {
         uint16_t color = mask[i] ? FOREGROUND_COLOR : BACKGROUND_COLOR;

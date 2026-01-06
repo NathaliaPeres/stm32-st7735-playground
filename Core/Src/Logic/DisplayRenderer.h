@@ -50,8 +50,8 @@ public:
 
 
 	void drawDiceFrame();
-	void drawPips();
-	void convertMaskToRGB565(uint8_t* mask, uint8_t size, uint8_t* outData);
+	void drawPips(uint8_t faceNumber);
+	void convertMaskToRGB565(const uint8_t* mask, uint8_t size, uint8_t* outData);
 	void rotateMask(MaskId id, uint8_t* outData, Rotation r);
 
 private:
