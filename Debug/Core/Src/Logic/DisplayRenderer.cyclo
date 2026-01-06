@@ -1,0 +1,4 @@
+../Core/Src/Logic/DisplayDriver.h:90:24:static DisplayDriver& DisplayDriver::getInstance()	1
+../Core/Src/Logic/DisplayRenderer.cpp:38:6:void DisplayRenderer::drawDiceFrame()	1
+../Core/Src/Logic/DisplayRenderer.cpp:68:6:void DisplayRenderer::convertMaskToRGB565(uint8_t*, uint8_t, uint8_t*)	3
+../Core/Src/Logic/DisplayRenderer.cpp:78:6:void DisplayRenderer::rotateMask(MaskId, uint8_t*, Rotation)	7

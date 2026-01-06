@@ -1,0 +1,13 @@
+C:/Users/manza/Desktop/Pastas/trabalhos/MiniTela/Core/Src/Hal/SPIHal.h:18:17:static SPIHal& SPIHal::getInstance()	4	static
+../Core/Src/Logic/DisplayDriver.cpp:77:6:void DisplayDriver::select()	16	static
+../Core/Src/Logic/DisplayDriver.cpp:81:6:void DisplayDriver::unselect()	16	static
+../Core/Src/Logic/DisplayDriver.cpp:85:6:void DisplayDriver::reset()	16	static
+../Core/Src/Logic/DisplayDriver.cpp:91:6:void DisplayDriver::writeData(const uint8_t*, uint16_t)	24	static
+../Core/Src/Logic/DisplayDriver.cpp:96:6:void DisplayDriver::writeCommand(uint8_t)	16	static
+../Core/Src/Logic/DisplayDriver.cpp:101:6:void DisplayDriver::sendDataChunked(const uint8_t*, size_t)	40	static
+../Core/Src/Logic/DisplayDriver.cpp:114:6:void DisplayDriver::executeCommandList(const uint8_t*)	24	static
+../Core/Src/Logic/DisplayDriver.cpp:140:6:void DisplayDriver::init()	16	static
+../Core/Src/Logic/DisplayDriver.cpp:149:6:void DisplayDriver::setAddressWindow(uint8_t, uint8_t, uint8_t, uint8_t)	24	static
+../Core/Src/Logic/DisplayDriver.cpp:165:6:void DisplayDriver::drawWindow(uint8_t, uint8_t, uint8_t, uint8_t, const uint8_t*, size_t)	24	static
+../Core/Src/Logic/DisplayDriver.cpp:171:6:void DisplayDriver::fillWindow(uint8_t, uint8_t, uint8_t, uint8_t, uint16_t)	72	dynamic
+../Core/Src/Logic/DisplayDriver.cpp:194:6:void DisplayDriver::fillScreen(uint16_t)	24	static

@@ -1,0 +1,4 @@
+C:/Users/manza/Desktop/Pastas/trabalhos/MiniTela/Core/Src/Logic/DisplayRenderer.h:30:26:static DisplayRenderer& DisplayRenderer::getInstance()	4	static
+C:/Users/manza/Desktop/Pastas/trabalhos/MiniTela/Core/Src/Logic/DisplayDriver.h:90:24:static DisplayDriver& DisplayDriver::getInstance()	4	static
+../Core/Src/App/App.cpp:12:6:void App::init()	16	static
+../Core/Src/App/App.cpp:17:6:void App::loop()	16	static

@@ -1,0 +1,2 @@
+../Core/Src/Hal/SPIHal.cpp:12:6:void SPIHal::transmit(const uint8_t*, uint16_t)	24	static
+../Core/Src/Hal/SPIHal.cpp:18:17:void HAL_SPI_TxCpltCallback(SPI_HandleTypeDef*)	16	static
